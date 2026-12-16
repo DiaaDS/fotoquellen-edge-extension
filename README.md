@@ -8,11 +8,11 @@ Aufnahmen der tatsächlichen Erweiterungsoberfläche mit künstlichen Beispielda
 
 ### Scan und Übersicht
 
-![Fotoquellen mit Scan-Statistik und Quellenfilter](docs/oberflaeche.png)
+<img src="docs/oberflaeche.png" width="360" alt="Fotoquellen mit Scan-Statistik und Quellenfilter">
 
 ### Filtern und auswählen
 
-![Fotoquellen mit ausgewählten Drive-Treffern und aktivem Testmodus](docs/filter.png)
+<img src="docs/filter.png" width="360" alt="Fotoquellen mit ausgewählten Drive-Treffern und aktivem Testmodus">
 
 ## Funktionen
 
