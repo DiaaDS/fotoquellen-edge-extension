@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+<title id="title">Fotoquellen – Beispielansicht der Filter</title>
+<desc id="desc">Illustration mit erfundenen Landschaftsbildern, Quellenfilter und Scan-Zähler.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e4f2f0"/><stop offset="1" stop-color="#dce8f8"/></linearGradient>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#82bbd6"/><stop offset="1" stop-color="#f8d7b4"/></linearGradient>
+<clipPath id="window"><rect x="30" y="66" width="940" height="420" rx="16"/></clipPath>
+<g id="land"><rect width="126" height="91" fill="url(#sky)"/><circle cx="95" cy="24" r="11" fill="#ffe5ae"/><path d="M0 66 36 27 66 57 86 39 126 68V91H0Z" fill="#577c88"/><path d="m22 42 14-15 17 17-17-7Z" fill="#e1e9e9"/><path d="M0 73Q27 56 56 73T126 63V91H0Z" fill="#39756b"/><path d="M0 82Q40 70 72 83T126 76V91H0Z" fill="#26594e"/></g>
+</defs>
+<rect width="1000" height="520" rx="24" fill="url(#bg)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="32" y="43" font-size="21" font-weight="700" fill="#173f46">Fotoquellen</text>
+<text x="968" y="42" text-anchor="end" font-size="13" fill="#395961">Illustration · Beispieldaten</text>
+<g clip-path="url(#window)">
+<rect x="30" y="66" width="940" height="420" fill="#fff"/>
+<rect x="30" y="66" width="940" height="46" fill="#f3f6f7"/>
+<circle cx="51" cy="89" r="5" fill="#e78b80"/><circle cx="67" cy="89" r="5" fill="#e4bb65"/><circle cx="83" cy="89" r="5" fill="#7ebc99"/>
+<rect x="108" y="76" width="490" height="27" rx="13" fill="#e3e9ec"/>
+<text x="125" y="94" font-size="13" fill="#42565c">Google Fotos · Beispielansicht</text>
+<text x="58" y="153" font-size="24" font-weight="700" fill="#263e47">Mediathek</text>
+<text x="58" y="180" font-size="13" fill="#657981">Synthetische Vorschauen</text>
+<g transform="translate(58 201)"><use href="#land"/></g>
+<g transform="translate(194 201)"><use href="#land"/><rect width="126" height="91" fill="#916fb0" opacity=".19"/></g>
+<g transform="translate(330 201)"><use href="#land"/><rect width="126" height="91" fill="#e6a558" opacity=".17"/></g>
+<g transform="translate(58 302)"><use href="#land"/><rect width="126" height="91" fill="#4479ae" opacity=".18"/></g>
+<g transform="translate(194 302)"><use href="#land"/></g>
+<g transform="translate(330 302)"><use href="#land"/><rect width="126" height="91" fill="#886eb3" opacity=".15"/></g>
+<rect x="493" y="112" width="477" height="374" fill="#f8fafb"/>
+<path d="M493 112V486" stroke="#d4dfe2"/>
+<text x="520" y="151" font-size="22" font-weight="700" fill="#173f46">Fotoquellen</text>
+<rect x="520" y="168" width="420" height="48" rx="9" fill="#e1f1ec"/>
+<text x="536" y="188" font-size="13" fill="#28594e">Scan abgeschlossen</text>
+<text x="536" y="205" font-size="13" font-weight="600" fill="#21483e">120 geprüft · 32 Treffer</text>
+<text x="520" y="246" font-size="14" font-weight="600" fill="#30474f">Upload-Quelle</text>
+<rect x="520" y="256" width="420" height="39" rx="7" fill="#fff" stroke="#a8bdc2"/>
+<text x="535" y="281" font-size="15" fill="#263e47">Aus Drive for Desktop hochgeladen</text>
+<path d="m913 272 6 6 6-6" fill="none" stroke="#425d65" stroke-width="2"/>
+<rect x="520" y="310" width="420" height="39" rx="7" fill="#14786b"/>
+<text x="730" y="335" text-anchor="middle" font-size="15" font-weight="600" fill="white">Alle gefilterten Bilder auswählen</text>
+<rect x="520" y="366" width="18" height="18" rx="4" fill="#14786b"/>
+<path d="m524 375 4 4 7-9" fill="none" stroke="white" stroke-width="2"/>
+<text x="547" y="380" font-size="14" fill="#30474f">Testmodus aktiv</text>
+<text x="520" y="414" font-size="14" fill="#52666e">32 ausgewählt · Quelle erneut prüfen</text>
+<rect x="520" y="430" width="420" height="36" rx="7" fill="#e5ecee"/>
+<text x="730" y="453" text-anchor="middle" font-size="14" fill="#41575f">Auswahl im Testmodus prüfen</text>
+</g>
+<rect x="30" y="66" width="940" height="420" rx="16" fill="none" stroke="#bbd0d5"/>
+</g></svg>
