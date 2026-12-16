@@ -2,6 +2,18 @@
 
 Eine Erweiterung für Microsoft Edge und Chromium-basierte Chrome-Versionen, die Upload-Quellen in Google Fotos lokal prüft und Medien nach Quelle filtert. Besonders hilfreich ist sie für Fotos und Videos mit der Angabe „Aus Drive for Desktop hochgeladen“.
 
+## Screenshots
+
+Aufnahmen der tatsächlichen Erweiterungsoberfläche mit künstlichen Beispieldaten. Es wurden keine privaten Fotos oder Kontodaten verwendet.
+
+### Scan und Übersicht
+
+![Fotoquellen mit Scan-Statistik und Quellenfilter](docs/oberflaeche.png)
+
+### Filtern und auswählen
+
+![Fotoquellen mit ausgewählten Drive-Treffern und aktivem Testmodus](docs/filter.png)
+
 ## Funktionen
 
 - Mediathek durchlaufen und Quellen einzelner Medien aus der sichtbaren Google-Fotos-Detailansicht lesen
