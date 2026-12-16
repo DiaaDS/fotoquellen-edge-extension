@@ -1,0 +1,25 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><title>Fotoquellen</title><link rel="stylesheet" href="style.css">
+<header><img src="48.png" width="36" height="36"><div><strong>Fotoquellen 2.1.10</strong><small id="user">Google Fotos öffnen</small></div><button id="theme">Hell / Dunkel</button></header>
+<section><button id="connect">Aktives Konto verbinden</button> <button id="diag">Diagnose</button>
+<button id="single">Offenes Einzelbild prüfen</button><button id="sample">Stichprobe (5 Medien)</button><button id="compare">Tempovergleich</button><pre id="result"></pre>
+<div class="row"><button id="start" class="main">Scan starten</button><button id="pause">Scan pausieren</button><button id="resume">Scan fortsetzen</button><button id="stop">Scan abbrechen</button></div>
+<label>Mindestabstand <select id="delay"><option value="1500" selected>1,5 s</option><option value="3000">3 s</option><option value="6000">6 s</option><option value="15000">15 s</option></select></label><small>Die Einstellung bleibt gespeichert. Wiederholungen warten bei Fehlern zusätzlich.</small>
+<progress id="progress"></progress><div id="state" role="status">Bereit</div><div id="coverage"></div>
+<div id="stats"></div><p id="totals"></p><small>Die Quellen werden beim Scrollen geprüft. Die Auswahl gilt für die bisherigen Treffer. Zum Löschen erst pausieren.</small></section>
+<section><label>Upload-Quelle<select id="source"></select></label>
+<div class="row"><label>Aufnahme ab<input type="date" id="from"></label><label>bis einschließlich<input type="date" id="to"></label></div>
+<label><input id="stacks" type="checkbox"> Nur gesperrte Stapelaufnahmen</label><button id="all">Alle gefilterten Bilder auswählen</button> <button id="none">Auswahl aufheben</button>
+<div id="gallery"></div><div class="row"><button id="prev">Zurück</button><span id="page"></span><button id="next">Weiter</button></div></section>
+<section><label><input id="group" type="checkbox" checked> Gruppenlöschung in Google Fotos</label>
+<small>Ab zwei Medien derselben Quelle. Im Testmodus wird die Auswahl wieder aufgehoben. Im Echtbetrieb bestätigst du die Gruppe zuletzt in Google Fotos.</small>
+<label><input id="dry" type="checkbox" checked> Testmodus · keine Änderungen</label>
+<button id="remove" class="main">Ausgewählte Bilder löschen</button><button id="cancel">Vorgang stoppen</button>
+<small id="removeHint" role="status"></small>
+<button id="reviewPending">Offene Drive-Vorgänge gesammelt prüfen</button>
+<small>Prüft Quelle, Datei und verfügbare Papierkorb-Aktion erneut. Verschiebt nichts.</small>
+<button id="verifyTrash">Papierkorb abgleichen</button>
+<small>Übernimmt nur Medien als verschoben, deren ID im Google-Fotos-Papierkorb gefunden wurde.</small>
+<details open><summary>Prüf- und Fehlerprotokoll</summary><pre id="log"></pre></details>
+<button id="clear">Lokalen Scan zurücksetzen</button></section>
+<dialog id="ask"><h2>In den Papierkorb?</h2><p id="question"></p><form method="dialog"><button value="no" autofocus>Abbrechen</button><button class="danger" value="yes">Verschieben</button></form></dialog>
+<script src="core.js"></script><script src="panel.js"></script></html>

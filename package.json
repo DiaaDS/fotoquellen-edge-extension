@@ -1,0 +1,16 @@
+{
+  "name": "fotoquellen-edge-extension",
+  "version": "2.1.10",
+  "private": true,
+  "description": "Browser-Erweiterung zum lokalen Filtern von Google Fotos nach Upload-Quelle",
+  "scripts": {
+    "test": "node --test tests/*.cjs"
+  },
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "6.2.9",
+    "jsdom": "31.3.0"
+  }
+}

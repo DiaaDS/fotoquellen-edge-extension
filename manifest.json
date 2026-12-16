@@ -1,0 +1,11 @@
+{
+ "manifest_version":3,"name":"Fotoquellen","version":"2.1.10",
+ "description":"Upload-Quellen in Google Fotos lokal prüfen und filtern.",
+ "permissions":["sidePanel","unlimitedStorage"],
+ "host_permissions":["https://photos.google.com/*"],
+ "action":{"default_title":"Fotoquellen öffnen"},
+ "icons":{"16":"16.png","48":"48.png","128":"128.png"},
+ "background":{"service_worker":"worker.js"},
+ "side_panel":{"default_path":"panel.html"},
+ "content_scripts":[{"matches":["https://photos.google.com/*"],"js":["core.js","page.js"],"run_at":"document_end"}]
+}
