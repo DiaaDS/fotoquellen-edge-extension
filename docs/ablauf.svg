@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-labelledby="title desc">
+<title id="title">Ablauf mit Fotoquellen</title>
+<desc id="desc">Vier Schritte: Mediathek scannen, Quelle filtern, Auswahl testen und eine Verschiebung in den Papierkorb bestätigen.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#163b45"/><stop offset="1" stop-color="#214f55"/></linearGradient></defs>
+<rect width="1000" height="310" rx="24" fill="url(#bg)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="34" y="46" font-size="23" font-weight="700" fill="#fff">So funktioniert Fotoquellen</text>
+<text x="34" y="70" font-size="14" fill="#b9d7d8">Von der Quellenprüfung bis zur bestätigten Aktion</text>
+<g transform="translate(34 93)"><rect width="216" height="187" rx="14" fill="#f4f9f8"/><circle cx="25" cy="25" r="13" fill="#14786b"/><text x="25" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text><g stroke="#14786b" stroke-width="3" fill="none" stroke-linecap="round"><circle cx="104" cy="56" r="20"/><path d="m119 71 14 14"/></g>
+<text x="108" y="111" text-anchor="middle" font-size="17" font-weight="700" fill="#173f46">Scannen</text>
+<text x="108" y="139" text-anchor="middle" font-size="13" fill="#405961">Quellen lokal prüfen</text>
+<text x="108" y="157" text-anchor="middle" font-size="13" fill="#405961">und indexieren</text></g><g transform="translate(278 93)"><rect width="216" height="187" rx="14" fill="#f4f9f8"/><circle cx="25" cy="25" r="13" fill="#14786b"/><text x="25" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text><g stroke="#14786b" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M80 38h56l-21 25v20l-14-7V63Z"/></g>
+<text x="108" y="111" text-anchor="middle" font-size="17" font-weight="700" fill="#173f46">Filtern</text>
+<text x="108" y="139" text-anchor="middle" font-size="13" fill="#405961">Quelle auswählen</text>
+<text x="108" y="157" text-anchor="middle" font-size="13" fill="#405961">und Treffer markieren</text></g><g transform="translate(522 93)"><rect width="216" height="187" rx="14" fill="#f4f9f8"/><circle cx="25" cy="25" r="13" fill="#14786b"/><text x="25" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text><g stroke="#14786b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="84" y="36" width="48" height="48" rx="8"/><path d="m94 60 10 10 19-22"/></g>
+<text x="108" y="111" text-anchor="middle" font-size="17" font-weight="700" fill="#173f46">Testen</text>
+<text x="108" y="139" text-anchor="middle" font-size="13" fill="#405961">Auswahl kontrollieren</text>
+<text x="108" y="157" text-anchor="middle" font-size="13" fill="#405961">ohne Verschiebung</text></g><g transform="translate(766 93)"><rect width="216" height="187" rx="14" fill="#f4f9f8"/><circle cx="25" cy="25" r="13" fill="#14786b"/><text x="25" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4</text><g stroke="#14786b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M89 46h38l-4 38H93Z M84 44h48 M100 37h16 M103 54v21 M113 54v21"/></g>
+<text x="108" y="111" text-anchor="middle" font-size="17" font-weight="700" fill="#173f46">Bestätigen</text>
+<text x="108" y="139" text-anchor="middle" font-size="13" fill="#405961">In den Papierkorb</text>
+<text x="108" y="157" text-anchor="middle" font-size="13" fill="#405961">verschieben</text></g>
+</g></svg>
